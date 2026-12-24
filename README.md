@@ -2,51 +2,24 @@
 
 # 🎨 Asian Paints Sales Performance Dashboard
 
+**Sales · Profit · Targets · Products · Dealers · Inventory across India**
+
 ![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-F2C811?logo=powerbi&logoColor=black&style=for-the-badge) ![DAX](https://img.shields.io/badge/DAX-40%20Measures-0078D4?style=for-the-badge) ![Power Query](https://img.shields.io/badge/Power%20Query-ETL-217346?style=for-the-badge) ![CSV](https://img.shields.io/badge/Data-CSV%2011%20files-orange?style=for-the-badge) ![Pages](https://img.shields.io/badge/Report%20Pages-5-8A2BE2?style=for-the-badge) ![Period](https://img.shields.io/badge/Data%20Period-2022--2025-1F6FEB?style=for-the-badge) ![Portfolio](https://img.shields.io/badge/Project-Portfolio-E91E63?style=for-the-badge) ![Status](https://img.shields.io/badge/Status-Completed-2EA44F?style=for-the-badge)
 
-### 📥 [Download the Power BI File](https://drive.google.com/file/d/1b43T61nORAhuhZNVYBvlVcA7AVclTm_5/view?usp=sharing)
+### [📥 Download Power BI File](https://drive.google.com/file/d/1zb2LmxEUnLg_GlLWLSL58mT0c5y35ZxS/view?usp=sharing) &nbsp;|&nbsp; [💻 GitHub Repository](https://github.com/pranamiraj083-ship-it/asian-paints-sales-dashboard)
+
+**Author:** [pranamiraj083-ship-it](https://github.com/pranamiraj083-ship-it) &nbsp;·&nbsp; **Tools:** Power BI Desktop, Power Query, DAX &nbsp;·&nbsp; **Data:** CSV files, 2022 to 2025
 
 </div>
 
----
-
-An interactive **Power BI** report that analyses sales, profit, targets, products, dealers and inventory across India.
-
-**Author:** [Vishakha Maisuriya](https://github.com/vishakhamaisuriya17-hub) · **Tools:** Power BI Desktop, Power Query, DAX · **Data:** CSV files, 2022 to 2025
-
+> [!NOTE]
 > Academic / portfolio project built on sample data. It is not official Asian Paints data and is not affiliated with the company.
 
 ---
 
-## 📚 Contents
+## 🧭 Quick Links
 
-- [🎯 Objective](#-objective)
-- [📌 Headline KPIs](#-headline-kpis)
-- [📈 Key Results](#-key-results)
-- [📊 Dashboard Pages](#-dashboard-pages)
-  - [1. Executive Overview](#1-executive-overview)
-  - [2. Regional Performance](#2-regional-performance)
-  - [3. Product Analytics](#3-product-analytics)
-  - [4. Dealer Performance](#4-dealer-performance)
-  - [5. Trends & Forecasting](#5-trends--forecasting)
-- [🧹 Data Preparation (Power Query)](#-data-preparation-power-query)
-- [🧩 Data Model](#-data-model)
-- [📖 Data Dictionary](#-data-dictionary)
-- [🔗 Relationships](#-relationships)
-- [🧮 Calculated Tables and Columns](#-calculated-tables-and-columns)
-- [📐 DAX Measures](#-dax-measures)
-  - [Core Sales & Profit](#core-sales--profit)
-  - [Targets & Achievement](#targets--achievement)
-  - [Year to Date (financial year ending 31 March)](#year-to-date-financial-year-ending-31-march)
-  - [Growth (vs same period last year)](#growth-vs-same-period-last-year)
-  - [Regional Ranking & Contribution](#regional-ranking--contribution)
-  - [Dealer Analysis](#dealer-analysis)
-  - [Product & Inventory](#product--inventory)
-  - [Dynamic Scorecard](#dynamic-scorecard)
-- [🚀 How to Run](#-how-to-run)
-- [📝 Data Notes and Limitations](#-data-notes-and-limitations)
-- [👤 Author](#-author)
-- [🌐 Repository Link](#-repository-link)
+[Objective](#-objective) · [KPIs](#-headline-kpis) · [Pages](#-dashboard-pages) · [Results](#-key-results) · [Data Model](#-data-model) · [DAX](#-dax-measures) · [Run](#-how-to-run) · [Limitations](#-data-notes-and-limitations)
 
 ---
 
@@ -68,6 +41,103 @@ All dates, no filters applied.
 | Total Revenue | Total Profit | Profit Margin | Orders | Dealers | Products | Target Achievement |
 |---:|---:|---:|---:|---:|---:|---:|
 | ₹701.66 Cr | ₹228.03 Cr | 32.50% | 3,00,000 | 5,000 | 500 | 9.29% |
+
+---
+
+## 📊 Dashboard Pages
+
+The report has five pages, linked by navigation buttons.
+
+### 1. Executive Overview
+
+A one-page summary of sales performance.
+
+![Executive Overview](Sceenshots/Executive-Overview.png)
+
+<details>
+<summary><b>Visuals and slicers</b></summary>
+
+- KPI cards: Revenue, Profit, Profit Margin %, Orders, Target Achievement %
+- Monthly revenue trend and revenue vs target combo chart
+- Revenue by category (treemap) and by region (map)
+- Executive scorecard by product category
+- Slicers: Product Category, Dealer Type, State, Zone, Region, Date Range
+
+</details>
+
+### 2. Regional Performance
+
+Compares performance across Region, Zone, State and City.
+
+![Regional Performance](Sceenshots/Regional-Performance.png)
+
+<details>
+<summary><b>Visuals and slicers</b></summary>
+
+- KPI cards for revenue, profit, margin, orders and target achievement
+- Filled map and region ranking with contribution %
+- Top 10 states by revenue
+- Revenue vs target by region
+- Profit margin % heatmap by state and region
+- Slicers: Region, Zone, State, City, Date Range
+
+</details>
+
+### 3. Product Analytics
+
+Looks at categories, sub-categories and individual products.
+
+![Product Analytics](Sceenshots/Product-Analytics.png)
+
+<details>
+<summary><b>Visuals and slicers</b></summary>
+
+- KPI cards: Revenue, Profit, Margin %, Total Products, Avg Inventory Turnover
+- Top 10 products by revenue and by profit
+- Category revenue and contribution table, plus donut chart
+- Inventory turnover by category
+- Revenue vs profit scatter by category
+- Slicers: Category, Sub Category, Product Name, Date Range
+
+</details>
+
+### 4. Dealer Performance
+
+Tracks dealer revenue, visits and locations.
+
+![Dealer Performance](Sceenshots/Dealer-Performance.png)
+
+<details>
+<summary><b>Visuals and slicers</b></summary>
+
+- KPI cards: Revenue, Profit, Total Dealers, Orders, Avg Revenue per Dealer
+- Top 10 dealers and revenue range distribution
+- Monthly orders vs dealer visits
+- Visit revenue by visit type
+- Revenue, profit and margin by dealer type
+- Dealer location map and top 5 cities
+- Slicers: Dealer Type, Region, Zone, State, City, Date Range
+
+</details>
+
+### 5. Trends & Forecasting
+
+Shows year-to-date results, growth and a short forecast.
+
+![Trends & Forecasting](Sceenshots/Trends-Executive-Overview.png)
+
+<details>
+<summary><b>Visuals and slicers</b></summary>
+
+- KPI cards: YTD Revenue, YTD Profit, YTD Margin %, YoY Revenue and Profit Growth, Orders
+- Monthly revenue and profit trends, FY 2022-23 vs FY 2023-24
+- Scorecard matrix: Actual, Target, Ach %, vs PY
+- YTD revenue view by financial year
+- 6-month revenue forecast
+- Monthly YoY revenue and profit growth
+- Slicers: Region, Zone, Category, Dealer Type, Date Range
+
+</details>
 
 ---
 
@@ -110,79 +180,7 @@ Revenue is almost flat from 2022 to 2025. Profit margin stays close to 32.5% acr
 
 ---
 
-## 📊 Dashboard Pages
-
-The report has five pages, linked by navigation buttons.
-
-### 1. Executive Overview
-
-A one-page summary of sales performance.
-
-![Executive Overview](Sceenshots/Executive-Overview.png)
-
-- KPI cards: Revenue, Profit, Profit Margin %, Orders, Target Achievement %
-- Monthly revenue trend and revenue vs target combo chart
-- Revenue by category (treemap) and by region (map)
-- Executive scorecard by product category
-- Slicers: Product Category, Dealer Type, State, Zone, Region, Date Range
-
-### 2. Regional Performance
-
-Compares performance across Region, Zone, State and City.
-
-![Regional Performance](Sceenshots/Regional-Performance.png)
-
-- KPI cards for revenue, profit, margin, orders and target achievement
-- Filled map and region ranking with contribution %
-- Top 10 states by revenue
-- Revenue vs target by region
-- Profit margin % heatmap by state and region
-- Slicers: Region, Zone, State, City, Date Range
-
-### 3. Product Analytics
-
-Looks at categories, sub-categories and individual products.
-
-![Product Analytics](Sceenshots/Product-Analytics.png)
-
-- KPI cards: Revenue, Profit, Margin %, Total Products, Avg Inventory Turnover
-- Top 10 products by revenue and by profit
-- Category revenue and contribution table, plus donut chart
-- Inventory turnover by category
-- Revenue vs profit scatter by category
-- Slicers: Category, Sub Category, Product Name, Date Range
-
-### 4. Dealer Performance
-
-Tracks dealer revenue, visits and locations.
-
-![Dealer Performance](Sceenshots/Dealer-Performance.png)
-
-- KPI cards: Revenue, Profit, Total Dealers, Orders, Avg Revenue per Dealer
-- Top 10 dealers and revenue range distribution
-- Monthly orders vs dealer visits
-- Visit revenue by visit type
-- Revenue, profit and margin by dealer type
-- Dealer location map and top 5 cities
-- Slicers: Dealer Type, Region, Zone, State, City, Date Range
-
-### 5. Trends & Forecasting
-
-Shows year-to-date results, growth and a short forecast.
-
-![Trends & Forecasting](Sceenshots/Trends-Executive-Overview.png)
-
-- KPI cards: YTD Revenue, YTD Profit, YTD Margin %, YoY Revenue and Profit Growth, Orders
-- Monthly revenue and profit trends, FY 2022-23 vs FY 2023-24
-- Scorecard matrix: Actual, Target, Ach %, vs PY
-- YTD revenue view by financial year
-- 6-month revenue forecast
-- Monthly YoY revenue and profit growth
-- Slicers: Region, Zone, Category, Dealer Type, Date Range
-
----
-
-## 🧹 Data Preparation (Power Query)
+## 🧹 Data Preparation
 
 1. Each of the 11 CSV files is loaded as its own table.
 2. The first row is promoted to column headers.
@@ -234,7 +232,8 @@ erDiagram
 
 What each table and column means, in simple words.
 
-### FactSales
+<details>
+<summary><b>FactSales</b></summary>
 
 Every sale made. This is the main table.
 
@@ -253,7 +252,10 @@ Every sale made. This is the main table.
 | `CostAmount` | Decimal | Cost of the goods sold (₹) |
 | `ProfitAmount` | Decimal | Net sales minus cost (₹) |
 
-### FactTargets
+</details>
+
+<details>
+<summary><b>FactTargets</b></summary>
 
 What the business planned to achieve.
 
@@ -265,7 +267,10 @@ What the business planned to achieve.
 | `RevenueTarget` | Whole number | Planned revenue (₹) |
 | `ProfitTarget` | Whole number | Planned profit (₹) |
 
-### FactInventory
+</details>
+
+<details>
+<summary><b>FactInventory</b></summary>
 
 How much stock was available.
 
@@ -278,7 +283,10 @@ How much stock was available.
 | `OpeningStock` | Whole number | Units at the start |
 | `ClosingStock` | Whole number | Units at the end |
 
-### FactDealerVisits
+</details>
+
+<details>
+<summary><b>FactDealerVisits</b></summary>
 
 Visits made to dealers.
 
@@ -291,7 +299,10 @@ Visits made to dealers.
 | `VisitType` | Text | Purpose of the visit |
 | `RevenueGenerated` | Whole number | Revenue recorded for the visit (₹) |
 
-### DimDate
+</details>
+
+<details>
+<summary><b>DimDate</b></summary>
 
 Calendar used to filter by date.
 
@@ -304,7 +315,10 @@ Calendar used to filter by date.
 | `Month` | Whole number | Month number (1 to 12) |
 | `MonthName` | Text | Name of the month |
 
-### DimProduct
+</details>
+
+<details>
+<summary><b>DimProduct</b></summary>
 
 Details of each product.
 
@@ -315,7 +329,10 @@ Details of each product.
 | `Category` | Text | Product group |
 | `SubCategory` | Text | Economy, Standard or Premium |
 
-### ProductCostMaster
+</details>
+
+<details>
+<summary><b>ProductCostMaster</b></summary>
 
 Cost details of each product.
 
@@ -326,7 +343,10 @@ Cost details of each product.
 | `PackagingCost` | Whole number | Cost to pack the product (₹) |
 | `TransportationCost` | Whole number | Cost to transport the product (₹) |
 
-### DimDealer
+</details>
+
+<details>
+<summary><b>DimDealer</b></summary>
 
 Details of each dealer.
 
@@ -338,7 +358,10 @@ Details of each dealer.
 | `City` | Text | City name |
 | `State` | Text | State name |
 
-### DimCustomer
+</details>
+
+<details>
+<summary><b>DimCustomer</b></summary>
 
 Details of each customer.
 
@@ -348,7 +371,10 @@ Details of each customer.
 | `CustomerName` | Text | Name of the customer |
 | `CustomerType` | Text | Individual, Corporate, Builder, Contractor or Architect |
 
-### DimRegion
+</details>
+
+<details>
+<summary><b>DimRegion</b></summary>
 
 Details of each location.
 
@@ -360,7 +386,10 @@ Details of each location.
 | `State` | Text | State name |
 | `City` | Text | City name |
 
-### MarketingCampaigns
+</details>
+
+<details>
+<summary><b>MarketingCampaigns</b></summary>
 
 Campaign budgets and spending.
 
@@ -371,9 +400,14 @@ Campaign budgets and spending.
 | `Budget` | Whole number | Planned campaign amount (₹) |
 | `Spend` | Whole number | Amount actually spent (₹) |
 
+</details>
+
 ---
 
 ## 🔗 Relationships
+
+<details>
+<summary><b>View all 15 relationships</b></summary>
 
 | # | From | To | Cardinality | Filter direction | Active |
 |--:|---|---|---|---|---|
@@ -394,6 +428,8 @@ Campaign budgets and spending.
 | 15 | `DimDealer[Revenue Range]` | `Revenuesort[Revenue Range]` | Many to one | Single | Yes |
 
 Power BI's auto date/time feature also adds hidden date tables for `DimDate[Date]` and `DimDate[Month Start]`.
+
+</details>
 
 ---
 
@@ -466,7 +502,8 @@ DATE(
 
 The model has **40 measures** in 8 groups. Each one is shown with its table, purpose and formula.
 
-### Core Sales & Profit
+<details>
+<summary><b>Core Sales & Profit</b></summary>
 
 #### 1. Total Revenue (Cr)
 
@@ -513,7 +550,10 @@ Total Cost Amount =
 SUM(FactSales[CostAmount])
 ```
 
-### Targets & Achievement
+</details>
+
+<details>
+<summary><b>Targets & Achievement</b></summary>
 
 #### 6. Total Revenue Target (Cr)
 
@@ -574,7 +614,10 @@ RETURN
     DIVIDE(CurrentSales - PreviousSales, PreviousSales)
 ```
 
-### Year to Date (financial year ending 31 March)
+</details>
+
+<details>
+<summary><b>Year to Date (financial year ending 31 March)</b></summary>
 
 #### 11. YTD Revenue (Cr)
 
@@ -687,7 +730,10 @@ DIVIDE(
 )
 ```
 
-### Growth (vs same period last year)
+</details>
+
+<details>
+<summary><b>Growth (vs same period last year)</b></summary>
 
 #### 20. Monthly YoY Revenue Growth %
 
@@ -755,7 +801,10 @@ RETURN
     DIVIDE(CurrentProfit - PreviousProfit, PreviousProfit, 0)
 ```
 
-### Regional Ranking & Contribution
+</details>
+
+<details>
+<summary><b>Regional Ranking & Contribution</b></summary>
 
 #### 24. Revenue Rank
 
@@ -819,7 +868,10 @@ DIVIDE(
 )
 ```
 
-### Dealer Analysis
+</details>
+
+<details>
+<summary><b>Dealer Analysis</b></summary>
 
 #### 28. Total Dealers
 
@@ -890,7 +942,10 @@ DIVIDE(
 )
 ```
 
-### Product & Inventory
+</details>
+
+<details>
+<summary><b>Product & Inventory</b></summary>
 
 #### 34. Total Products
 
@@ -971,7 +1026,10 @@ DIVIDE(
 )
 ```
 
-### Dynamic Scorecard
+</details>
+
+<details>
+<summary><b>Dynamic Scorecard</b></summary>
 
 #### 40. Matrix Scorecard Value
 
@@ -1045,6 +1103,8 @@ RETURN
     IF(ISBLANK(Result), BLANK(), FORMAT(Result, F))
 ```
 
+</details>
+
 ---
 
 ## 🚀 How to Run
@@ -1052,10 +1112,10 @@ RETURN
 1. Clone or download this repository:
 
    ```bash
-   git clone https://github.com/vishakhamaisuriya17-hub/ASIAN-PAINTS-SALES-PERFORMANCE-DASHBOARD.git
+   git clone https://github.com/pranamiraj083-ship-it/asian-paints-sales-dashboard.git
    ```
 
-2. Download the `.pbix` file from [Google Drive](https://drive.google.com/file/d/1b43T61nORAhuhZNVYBvlVcA7AVclTm_5/view?usp=sharing).
+2. Download the `.pbix` file from [Google Drive](https://drive.google.com/file/d/1zb2LmxEUnLg_GlLWLSL58mT0c5y35ZxS/view?usp=sharing).
 3. Open `Asianpaints_Project.pbix` in **Power BI Desktop**.
 4. To refresh the data, unzip `All csv files/FactSales.zip` to get `FactSales.csv`. Then go to **Transform data → Data source settings** and point each CSV to your local folder.
 5. Click **Refresh**.
@@ -1081,12 +1141,6 @@ Suggested repository layout:
 
 ## 👤 Author
 
-**Vishakha Maisuriya**
+**GitHub:** [pranamiraj083-ship-it](https://github.com/pranamiraj083-ship-it)
 
-GitHub: [vishakhamaisuriya17-hub](https://github.com/vishakhamaisuriya17-hub)
-
----
-
-## 🌐 Repository Link
-
-🔗 [https://github.com/vishakhamaisuriya17-hub/ASIAN-PAINTS-SALES-PERFORMANCE-DASHBOARD](https://github.com/vishakhamaisuriya17-hub/ASIAN-PAINTS-SALES-PERFORMANCE-DASHBOARD)
+🔗 **Repository:** [https://github.com/pranamiraj083-ship-it/asian-paints-sales-dashboard](https://github.com/pranamiraj083-ship-it/asian-paints-sales-dashboard)
