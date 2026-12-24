@@ -52,7 +52,7 @@ The report has five pages, linked by navigation buttons.
 
 A one-page summary of sales performance.
 
-![Executive Overview](Sceenshots/Executive-Overview.png)
+![Executive Overview](screen_shots/executive_overview.png)
 
 <details>
 <summary><b>Visuals and slicers</b></summary>
@@ -69,7 +69,7 @@ A one-page summary of sales performance.
 
 Compares performance across Region, Zone, State and City.
 
-![Regional Performance](Sceenshots/Regional-Performance.png)
+![Regional Performance](screen_shots/regional_performance.png)
 
 <details>
 <summary><b>Visuals and slicers</b></summary>
@@ -87,7 +87,7 @@ Compares performance across Region, Zone, State and City.
 
 Looks at categories, sub-categories and individual products.
 
-![Product Analytics](Sceenshots/Product-Analytics.png)
+![Product Analytics](screen_shots/product_analytics.png)
 
 <details>
 <summary><b>Visuals and slicers</b></summary>
@@ -105,7 +105,7 @@ Looks at categories, sub-categories and individual products.
 
 Tracks dealer revenue, visits and locations.
 
-![Dealer Performance](Sceenshots/Dealer-Performance.png)
+![Dealer Performance](screen_shots/dealer_performance.png)
 
 <details>
 <summary><b>Visuals and slicers</b></summary>
@@ -124,7 +124,7 @@ Tracks dealer revenue, visits and locations.
 
 Shows year-to-date results, growth and a short forecast.
 
-![Trends & Forecasting](Sceenshots/Trends-Executive-Overview.png)
+![Trends & Forecasting](screen_shots/trend&executive.png)
 
 <details>
 <summary><b>Visuals and slicers</b></summary>
